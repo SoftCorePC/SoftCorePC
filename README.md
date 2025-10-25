@@ -1,4 +1,6 @@
-## Hi there 👋
+
+# [SoftCorePC](https://softcorepc.com/)
+## CAN yOU lIKE MY WEBSITE
 
 <!--
 **SoftCorePC/SoftCorePC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
